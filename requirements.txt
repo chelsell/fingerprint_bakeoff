@@ -1,0 +1,10 @@
+# Minimal pip requirements (prefer Conda for RDKit if possible)
+numpy
+pandas
+tqdm
+pubchempy
+rdkit-pypi
+
+# Optional fingerprints
+mhfp
+map4-ojmb==1.0

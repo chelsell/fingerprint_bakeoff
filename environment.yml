@@ -1,0 +1,10 @@
+name: bakeoff-fp
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - rdkit
+  - numpy
+  - pandas
+  - tqdm
+  - pubchempy
