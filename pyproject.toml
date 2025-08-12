@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nmrtools"
+version = "0.0.0"
+requires-python = ">=3.10"
+description = "Offline NMR predictors and NMR plugins for the bakeoff"
+dynamic = []
+
+[tool.setuptools]
+# Only include our package, not runs/, nmrshiftdb_lib/, etc.
+packages = { find = { include = ["nmrtools*"], exclude = [
+  "runs*", "runs_all*", "runs_map4_mhfp*", "nmrshiftdb_lib*", "notebooks*", "scripts*"
+]} }
+
